@@ -1,0 +1,30 @@
+RID NEXT-SPIN MEMORY DASHBOARD v0.1.4 — ZERO-EXCLUDED TEST
+
+1. Extract the ZIP completely.
+2. Open index.html in Chrome or Edge.
+3. Upload sample-data/sample-historical.csv under Historical Memory.
+4. Click Build & Save Memory.
+5. Confirm the status reports zero results excluded.
+6. Open Historical Next-Number Memory and confirm only starting numbers 1–36 are available.
+7. Confirm every ranking contains only numbers 1–36.
+8. Upload sample-data/sample-today.csv under Today's Spin File.
+9. Confirm pairs touching 0 are not present in Transition-by-Transition Results.
+10. Confirm numbers on opposite sides of 0 are not joined into a new pair.
+11. Switch between Top 8, Top 16, Top 21, and Manual Set.
+12. Confirm Manual Set contains only 1–36.
+13. Refresh the page and confirm the historical memory returns automatically.
+
+Example zero rule:
+26 → 0 → 1 produces no 26 → 0, no 0 → 1, and no artificial 26 → 1 transition.
+
+14. Upload a daily file with timestamps and confirm the 24-hour graph appears.
+15. Switch between Top 8, Top 16, Top 21, and Manual Set and confirm the graph updates.
+16. Confirm the hourly table below the graph shows hours 00:00 to 23:00.
+
+17. Confirm the six highest-performing non-empty hours are highlighted in red on the chart.
+18. Confirm the same six hours are marked BEST 6 in the hourly table.
+19. Switch Top 8, Top 16, and Top 21 and confirm the highlighted six hours recalculate for each filter.
+
+17. Confirm graph labels run: 00:00, 01:00, 02:00 ... 23:00, 00:01.
+18. Confirm the 00:00–00:59 result is plotted above 01:00.
+19. Confirm the 23:00–23:59 result is plotted above the final 00:01 label.
